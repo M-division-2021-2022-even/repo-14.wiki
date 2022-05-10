@@ -2,9 +2,10 @@
 
 ![Similar mechanism Machine](https://github.com/M-division-2021-2022-even/repo-14/blob/main/1652182424042.jpg)
 
-The machine is helpful in reducing the volume of paper cup thrown in dustbin.
+The machine is helpful in reducing the volume of paper cup thrown in dustbin.We can adjust the force to be applied on paper cup to be crushed.
 
 The above image is taken from screenshot of one of these videos.
+The paper cup crushing can also be done using this mechanism.
 
 |Sl.No.|Components|Cost|
 |------|----------|----|
