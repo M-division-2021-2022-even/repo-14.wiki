@@ -26,5 +26,8 @@
      q=Infrared+Sensor&hl=en&source=lnms&tbm=isch&sa=X&ved=2ahUKEwi19o6Ztdb3AhWHR2wGHVIgC60Q_AUoAnoECAIQBA&biw=1536&bih=746&dpr=1.25#imgrc=rqYyMWpjx8kwPM
 ![](https://robu.in/wp-content/uploads/2016/01/IR-sensor-Module-1.jpg)
 
-## 4.
+## 4.Cup Holder:-
+     *It is used to hold the cans.
+     *Image Source:-https://www.google.com/search?q=Cup+Holder&tbm=isch&ved=2ahUKEwjVj6e2tdb3AhVg_TgGHYWqDjsQ2-cCegQIABAA&oq=Cup+Holder&gs_lcp=CgNpbWcQAzIICAAQgAQQsQMyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQ6BAgAEEM6CwgAEIAEELEDEIMBOggIABCxAxCDAVCjBljtMmCOOWgAcAB4BIABvgSIAdIikgELMC40LjQuMS4zLjKYAQCgAQGqAQtnd3Mtd2l6LWltZ7ABAMABAQ&sclient=img&ei=sCF7YtX3B-D64-EPhdW62AM&bih=746&biw=1536&hl=en#imgrc=C-OPqYkis-K_iM
+![](https://5.imimg.com/data5/LM/SV/YS/SELLER-557161/2-cup-holder-500x500.jpg)
 
