@@ -1,20 +1,20 @@
 |Sl.No|     Question       | Answers | Objective / Function / Constraint|
 |-----|-------------|-----|---------|
-|1| How should be the usage of machine? |It should be user friendly|Objective|
-|2|Why crushing of paper cup is required ?|To reduce volume of waste paper cup stored in dustbin|Objective/Function|
-|3|What is the size of machine?|(1ft)*(1ft)*(1ft)|Constraint|
+|1| How should be the usage of the machine? |It should be user-friendly |Objective|
+|2|Why crushing of paper cups is required ?|To reduce the volume of waste paper cups stored in dustbin|Objective/Function|
+|3|What is the size of the machine?|(1ft)*(1ft)*(1ft)|Constraint|
 |4|What is the weight of the machine?|low weight|Objective|
 |5|What is the supply power source?|DC|Constraint|
-|6|Whether it is portable or no?|portable|Objective|
+|6|Whether it is portable or not?|portable|Objective|
 |7|Whether it should be manual or automatic?|automatic|Objective|
 |8|Which materials do you want it?|arduino,actuator,sensor and other things|Constraint|
-|9|Do you want a indication of success ?|yes,like beep sound or led indicator|Function|
+|9|Do you want an indication of success ?|yes, like a beep sound or led indicator|Function|
 |10|What is the Size of the cup?|Regular size|Constraint|
 |11|What is the deadline for submission?|3 months|Constraint|
-|12|Do you want horizontal or vertical crusher?|horizontal crusher|Constraint|
-|13|Do you want to crush mutiple or a single cup at a time?|single|Function|
-|14|How is the budget of crushing Machine?|Low budget|Objective|
-|15|Whether detector is required to sense the cup?|Yes|Function|
+|12|Do you want a horizontal or vertical crusher?|horizontal crusher|Constraint|
+|13|Do you want to crush multiple or a single cup at a time?|single|Function|
+|14|How is the budget of the crushing Machine?|Low budget|Objective|
+|15|Whether a detector is required to sense the cup?|Yes|Function|
 |16|Where to store the crushed paper cup?|Dustbin below the crushing machine|Function|
 |17|How to collect cups for crushing?|using cup holder|Function|
 
@@ -40,8 +40,9 @@ Design an automatic paper cup crushing machine to collect cups and crushing to r
 |06|Machine should be completed in the time span of 3 months|
 
 ### Problem definition 1.2
-Design an automatic paper cup crushing machine whose volume should be 1ft x 1ft x 1ft
-and it should be powered by a DC source to crush a paper cup of regular size, Horizontally once at a time. And should be made in the timeline of 3 months. The components to be used are Arduino, actuator, sensor and other subsystems.
+Design an automatic paper cup crusher. Its capacity should be 30cmx30cmx30cm. 
+ To squeeze a regular size paper cup horizontally once, power it from a DC power source. And it should be done in a three month time frame. The components  used are Arduino, actuators, sensors and other subsystems.
+
 
 |Sl No| Functions|
 |----|-------------|
@@ -56,9 +57,3 @@ and it should be powered by a DC source to crush a paper cup of regular size, Ho
 Design an automatic paper cup crushing machine to collect cups and crushing to reduce its volume so it can occupy less space in the dustbin. The machine should be lightweight & portable also the cost of the machine should be as low as possible.
 whose volume should be 1ft x 1ft x 1ft
 and it should be powered by a DC source to crush a paper cup of regular size, Horizontally once at a time. And should be made in the timeline of 3 months. The components to be used are Arduino, actuator, sensor and other subsystems.
-
-
-
-
-
-
