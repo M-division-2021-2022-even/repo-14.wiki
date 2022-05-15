@@ -1,6 +1,11 @@
+# Need Statement:
+
+Automatic paper cup crushing machine
+
+## 1.1 Question and answer
 |Sl.No|     Question       | Answers | Objective / Function / Constraint|
 |-----|-------------|-----|---------|
-|1| How should be the usage of the machine? |It should be user-friendly |Objective|
+|1| Should the machine be user friendly? |It should be user-friendly |Objective|
 |2|Why crushing of paper cups is required ?|To reduce the volume of waste paper cups stored in dustbin|Objective/Function|
 |3|What is the size of the machine?|(1ft)*(1ft)*(1ft)|Constraint|
 |4|What is the weight of the machine?|low weight|Objective|
@@ -18,6 +23,14 @@
 |16|Where to store the crushed paper cup?|Dustbin below the crushing machine|Function|
 |17|How to collect cups for crushing?|using cup holder|Function|
 
+## 1.2 Basic Survey and requirement
+|Sl No|Observation from survey|Requirement|
+|-----|-----------------------|-----------|
+|01|Weight if machine|It should be easy to carry and portable|
+|01|Cost|Machine should be of low budget|
+|01|Materials to be used|Light weight materials|
+
+## 1.3 Identifying Client's Objectives
 |Sl No| Objectives|
 |----|-------------|
 |01|Must be user friendly|
@@ -25,11 +38,12 @@
 |03|It should have less weight|
 |04|It should be portable|
 |05|It should be automatic|
-|06|Low budget machine
+|06|Low budget machine|
 
 ### Problem Definition 1.1
 Design an automatic paper cup crushing machine to collect cups and crushing to reduce its volume so it can occupy less space in the dustbin. The machine should be lightweight & portable also the cost of the machine should be as low as possible.
 
+## Identify constraints
 |Sl No| Constraints|
 |----|-------------|
 |01|Its dimensions should be not more than 1ftx1ftx1ft|
@@ -41,11 +55,11 @@ Design an automatic paper cup crushing machine to collect cups and crushing to r
 
 ### Problem definition 1.2
 Design an automatic paper cup crusher. Its capacity should be 30cmx30cmx30cm. 
- To squeeze a regular size paper cup horizontally once, power it from a DC power source. And it should be done in a three month time frame. The components  used are Arduino, actuators, sensors and other subsystems.
+To squeeze a regular size paper cup horizontally once, power it from a DC power source. And it should be done in a three month time frame. The components  used are Arduino, actuators, sensors and other subsystems.
 
-
+## Establish Functions
 |Sl No| Functions|
-|----|-------------|
+|-----|----------|
 |01|To reduce the volume of waste paper cups|
 |02|Should intimate user by led lights after crushing|
 |03|Single cup must be crushed at a time|
@@ -56,4 +70,4 @@ Design an automatic paper cup crusher. Its capacity should be 30cmx30cmx30cm.
 ### Problem definition 1.3
 Design an automatic paper cup crushing machine to collect cups and crushing to reduce its volume so it can occupy less space in the dustbin. The machine should be lightweight & portable also the cost of the machine should be as low as possible.
 whose volume should be 1ft x 1ft x 1ft
-and it should be powered by a DC source to crush a paper cup of regular size, Horizontally once at a time. And should be made in the timeline of 3 months. The components to be used are Arduino, actuator, sensor and other subsystems.
+and it should be powered by a DC source to crush a paper cup of regular size, Horizontally once at a time. And should be made in the timeline of 3 months. The components to be used are Arduino, actuator, sensor and other subsystems. The cup must be collected in cup holder,It should reduce the volume of waste paper cup once at a time after sensing the cup and indicate a by led lights after crushing the cup further the crushed paper should be disposed in dustbin.
