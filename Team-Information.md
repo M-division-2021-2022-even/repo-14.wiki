@@ -1,0 +1,6 @@
+|Student name|USN|roll no| mail ID|
+|------------|---|-------|--------|
+|Adwait S|01FE21BCS222|1356|01FE21BCS222@KLETECH.AC.IN|
+|Swapnil |01FE21BCI012|1319|01FE21BCI012@KLETECH.AC.IN|
+|Shree harsha|01FE21B|
+|Sagar|01FE21BCI010|1317|01FE21BCI010@KLETECH.AC.IN|
