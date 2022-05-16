@@ -5,6 +5,9 @@
 * T-stepper motor
 * Power supply
 * Paper cups
+* IR sensor
+* dustbin
+
 
 # LINKS:
 https://youtu.be/6hWBgng3zpQ
