@@ -1,5 +1,5 @@
-# Engineering exploration
-## Pertinent Information Gathering Document
+## Need statement
+A canteen is planning to dispose of its used cups to disposal unit by crushing the cups to minimize the size of the cups or to recycle it. So they are in need of a machine that crushes the cup.
 ### project: paper cup crushing machine
 ![image](https://user-images.githubusercontent.com/67193262/167682768-17b03dde-701b-461d-9560-b813f2d11945.png)
 
