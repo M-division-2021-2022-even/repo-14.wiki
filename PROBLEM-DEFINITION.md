@@ -1,6 +1,5 @@
 # Need Statement:
-
-Automatic paper cup crushing machine
+A canteen is planning to dispose of its used cups to disposal unit by crushing the cups to minimize the size of the cups or to recycle it. So they are in need of a machine that crushes the cup.
 
 ## 1.1 Question and answer
 |Sl.No|     Question       | Answers | Objective / Function / Constraint|
