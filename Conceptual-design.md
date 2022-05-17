@@ -16,5 +16,6 @@
 # Morphological Chart
 |Sl no|Functions|Means 1|Means 2|Means 3|Means 4|
 |-----|---------|-------|-------|-------|-------|
-|1|collect the cup| ![Robotic clamp](![image](https://user-images.githubusercontent.com/104898319/168813201-2e18b701-69c0-4314-b81b-6b749dd31d93.png)) |
+|1|collect the cup||
+ 
 
