@@ -14,8 +14,7 @@
 ![Function tree](https://user-images.githubusercontent.com/104886683/168807179-6e270004-a78a-47cd-a28e-b369aa87bf93.jpg)
 
 # Morphological Chart
-|Sl no|Functions|Means 1|Means 2|Means 3|Means 4|
-|-----|---------|-------|-------|-------|-------|
-|1|collect the cup||
+![Screenshot (62)](https://user-images.githubusercontent.com/104898319/168831687-d5feacbf-ca7f-4b48-b13c-2d7bf124ce2b.png)
+
  
 
